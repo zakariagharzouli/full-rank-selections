@@ -1,0 +1,15 @@
+Reproduction log - v1.1 - Python 3.12.10
+
+python -B -S code/reproduire.py calculs
+Reproduced 3 graphs, two row examples, two block counts and one SAT gadget.
+
+python -B -S code/verifier_raccordement.py
+45 matrices de raccordement, rangs et factorisations verifies
+36 formes de Smith confirmees par le PGCD des mineurs
+210 modeles de lignes : deux algorithmes et enumeration, comptes exacts et modulaires
+Observations non coordonnees : 4 valeurs communes confirmees directement
+256 bits prives, rang 6, h=0 : 374 etats de chaque cote, compte exact de 1280 bits
+256 bits prives, rang 6, h=2 : 374 etats de chaque cote, compte exact de 1292 bits
+Rang 10, modulo 2 : 1024 termes sur 229755605 sous-espaces, parite 1 controlee par le compte 6561
+Rang 256 : parite 1 par Gauss, controle par le compte ferme 3^254
+45 graphes, 160 gadgets booleens et 5 reductions completes modulo 4

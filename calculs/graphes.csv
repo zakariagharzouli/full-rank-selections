@@ -1,0 +1,4 @@
+graph,vertices,edges,colorings,color_orbits,exact,mod4
+triangle,3,3,6,1,14,2
+cycle_4,4,4,18,3,30,2
+complete_4,4,6,0,0,1960,0
